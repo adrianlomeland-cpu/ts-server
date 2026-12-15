@@ -1,0 +1,9 @@
+{
+  "name": "tactical-strike-server",
+  "version": "1.0.0",
+  "description": "Rom-server (relay) for Tactical Strike – venner i private rom",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
